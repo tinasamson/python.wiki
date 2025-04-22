@@ -109,7 +109,7 @@ while i<10:
   i+=1   # important otherwise it will run forever
 ```
 
-## Functions
+## 4. Functions
 functions is a group of related statements that perform a specific task
 ```
 def HelloWorld(name):
@@ -119,10 +119,10 @@ def HelloWorld(name):
 HelloWorld("Sam")
 ```
 
-## Objects
+## 5. Objects
 classes are user defined blueprints or prototypes
 ```
-Class DefineClass:
+class DefineClass:
   num = 100
   def example(self):
     print("This is an example")
@@ -131,4 +131,45 @@ obj = DefineClass()
 obj.example()
 print(obj.num)  #output would be the number 100
 ```
-constructor is a method which is automatically called when you create an object for any class
+constructor is a method which is automatically called when you create an object for any class. In python, the __init__ is a default constructor:
+```
+class Calculator:
+  def __init__(self):
+    pass
+  def sum(self):
+    pass
+```
+
+**Types of variables:**
+- class variables : Variables inside your class
+- Instance variables: Variables defined inside your constructor
+
+**self** key is mandatory for calling variable names into method
+
+```
+class Calculator:
+  def __init__(self, a, b):
+    self.a = a
+    self.b = b
+    
+  def sum(self):
+    return self.a + self.b
+
+obj= Calculator(3, 7)
+obj.sum()
+```
+### 5.2. Inheritance from child to parent
+Gives all the parent properties method access to your child class. In the child constructor, you have to mandatorily call parent constructor only when you have to pass parameters to the constructor
+
+```
+from demo import Calculator
+class Child(Calculator):
+  num2 = 5
+  def __init__(self):
+    Calculator.__init__(self, 5, 8)
+  def getData(self):
+    return self.num2 + self.num  #Were self.num comes from the Calculator class
+
+obj = Child()
+obj.getData()
+```
