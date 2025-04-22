@@ -1,6 +1,14 @@
 # Welcome to the python wiki!
 
 ## 1. Data types
+* Numeric data types: int, float, complex
+* String data types: str
+* Sequence types: list, tuple, range
+* Binary types: bytes, bytearray, memoryview
+* Mapping data type: dict
+* Boolean type: bool
+* Set data types: set, frozenset
+
 How to create a new string with different types of data:
 Example:
 ```
