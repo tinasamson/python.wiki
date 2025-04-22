@@ -57,3 +57,35 @@ dic["b"] = 60
 dic["c"] = "Hello"
 print(dic) #output would be: {"a":80, "b":60, "c":"Hello"}
 ```
+
+## 2. Conditions
+### 2.1. If statement
+```
+a = 20
+if a == 21:
+  print("Succes")
+elif a < 21:
+  print("almost there") # output would be this one
+else:
+  print("Fail")
+```
+
+## 3. Loops
+### 3.1. For loop
+```
+obj = [3, 50, 7, 9]
+for i in obj:
+  print(i)
+
+sum = 0
+for j in range(1, 5):  # range from 1 till 4, it doesn´t include 5
+  sum += j
+print(sum)
+
+for k in range(1, 10, 2): #range from 1 till 9 and every two numbers -> 1, 3, 5, 7, 9
+  print(k)
+
+for m in range(10): #range from 0 till 9 and every two numbers -> 0, 1, 2, 3, 4, 5, 6, 7, 8, 9
+  print(k)
+```
+### 3.2. While loop
