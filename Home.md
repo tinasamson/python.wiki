@@ -28,11 +28,11 @@ append() adds a new element in the end of a list
 ```
 values.append("last") # output would be [1, 3, "hello", 5.6, "last"]
 ```
-### 1.1.3. Update an element of a list
+#### 1.1.3. Update an element of a list
 ```
 values[2] = 80  # output would be [1, 3, 80, 5.6]
 ```
-### 1.1.4. Delete an element of a list
+#### 1.1.4. Delete an element of a list
 ```
 del values[0] #output would be [3, "hello", 5.6]
 ```
