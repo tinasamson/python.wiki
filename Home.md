@@ -9,11 +9,51 @@
 * Boolean type: bool
 * Set data types: set, frozenset
 
+### 1.1. String
+String is a sequence of characters. Python supports Unicode characters. Generally, strings are represented by either single or double-quotes.
+
+```
+str = "HelloWorld"
+str[2] #output would be "l"
+str[0:4] #output would be "Hello"
+```
+#### 1.1.1. Operation Concatenate
+```
+str1 = "Hello"
+str2 = "World"
+print(str1 + str2) #Output would be "HelloWorld"
+```
 How to create a new string with different types of data:
 Example:
 ```
 b = 10
 "{}{}".format("Value is: ", b)
+```
+
+#### 1.1.2. Substring check
+```
+str = "HelloWorld"
+str1 = "World"
+
+print(str1 in str)  #output would be True
+```
+#### 1.1.3. Operation Split
+It is to split a string into two strings.
+```
+str = "example.com"
+var = str.split(".") #Creates two strings: ["example", "com"]
+
+print(var[0])  #output would be "example"
+```
+#### 1.1.4. Operation Strip
+It is to remove white space in de beginning and at the end of the string. lstrip() is to remove white space in the beginning and rstrip() is to remove white space at the end of the string.
+```
+str = "   Hello  "
+print(str.strip()) #Output would be "Hello"
+
+print(str.lstrip()) #Output would be "Hello  "
+
+print(str.rstrip()) #Output would be "  Hello"
 ```
 
 ### 1.1. List
