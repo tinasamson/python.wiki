@@ -89,3 +89,26 @@ for m in range(10): #range from 0 till 9 and every two numbers -> 0, 1, 2, 3, 4,
   print(k)
 ```
 ### 3.2. While loop
+```
+i = 0
+while i<10:
+  if i == 0:
+    i+=1
+    continue
+  if i == 3:
+    break
+  print(i)
+  i+=1   # important otherwise it will run forever
+```
+
+## Functions
+functions is a group of related statements that perform a specific task
+```
+def HelloWorld(name):
+  print("Hello "+ name) #output would be: "Hello Sam"
+
+
+HelloWorld("Sam")
+```
+
+## Objects
