@@ -13,4 +13,5 @@ b = 10
 values = [1, 3, "hello", 5.6]
 print(values[0]) # output would be: [1]
 print(values[2]) # output would be: ["Hello"]
+print(values[-1]) # output would be: [5.6]
 ```
