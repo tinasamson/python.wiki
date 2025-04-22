@@ -120,3 +120,15 @@ HelloWorld("Sam")
 ```
 
 ## Objects
+classes are user defined blueprints or prototypes
+```
+Class DefineClass:
+  num = 100
+  def example(self):
+    print("This is an example")
+
+obj = DefineClass()
+obj.example()
+print(obj.num)  #output would be the number 100
+```
+constructor is a method which is automatically called when you create an object for any class
