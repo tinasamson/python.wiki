@@ -213,3 +213,10 @@ class Child(Calculator):
 obj = Child()
 obj.getData()
 ```
+## 6. Read and write files
+### 6.1. Read file
+After opening file, don´t forget to close
+```
+file = open('example.txt')
+file.close()
+```
