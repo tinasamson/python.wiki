@@ -256,4 +256,54 @@ You can also open a file in read (r) mode or in write (w) mode
 with open('example.txt', 'r') as reader:
   content = reader.readlines()
   reversed(content)
+  with open('example.txt', 'w') as writer:
+    for line in reversed(content):
+      writer.write(line)  # it is going to rewrite the content of file but in reverse
+```
+
+## 7. Exceptions handling mechanism
+### 7.1. Raise exceptions
+For an exception error:
+```
+var = 4
+if var == 0:
+  raise Exception("Warning: Var is equal to zero")
+```
+For an assertion error:
+```
+var = 4
+if var == 0:
+  pass
+assert(var == 0) # Output would be an assertion error
+assert(var == 4) # No error detected
+```
+
+### 7.2. Try except mechanism
+try and except are exception reserved keywords
+When the try block fails, it goes inmediately to the except block. The execution will continue after that.
+```
+try:
+  with open('example.txt', 'r') as file:              #file doesn´t exist
+    file.read()
+except:
+  print("There is a failure in the try block")
+```
+To print the error message in the except block:
+```
+try:
+  with open('example.txt', 'r') as file:              #file doesn´t exist
+    file.read()
+except Exception as e:
+  print(e)
+```
+### 7.3. Finally keyword
+This will run no matter is the try block failed or passes. This is usefull for cleaning data, deleting cookies, etc..
+```
+try:
+  with open('example.txt', 'r') as file:              #file doesn´t exist
+    file.read()
+except Exception as e:
+  print(e)
+finally:
+  print("Try except block finished")
 ```
