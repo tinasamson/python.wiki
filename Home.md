@@ -297,7 +297,7 @@ except Exception as e:
   print(e)
 ```
 ### 7.3. Finally keyword
-This will run no matter is the try block failed or passes. This is usefull for cleaning data, deleting cookies, etc..
+This will run no matter if the try block failed or passes. This is usefull for cleaning data, deleting cookies, etc..
 ```
 try:
   with open('example.txt', 'r') as file:              #file doesn´t exist
