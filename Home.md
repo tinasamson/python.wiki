@@ -56,7 +56,7 @@ print(str.lstrip()) #Output would be "Hello  "
 print(str.rstrip()) #Output would be "  Hello"
 ```
 
-### 1.1. List
+### 1.2. List
 list is an ordered sequence of some data written using square brackets and commas.
 ```
 values = [1, 3, "hello", 5.6]
@@ -65,39 +65,45 @@ print(values[2]) # output would be: ["Hello"]
 print(values[-1]) # output would be: [5.6]
 print(values[2:]) # output would be ["hello", 5.6]
 ```
-#### 1.1.1. Operation insert
+#### 1.2.1. Operation insert
 insert() adds new element to a list in a specific position
 ```
 values.insert(3, "world") # output would be [1, 3, "hello", "world", 5.6]
 ```
 
-#### 1.1.2. Operation append
+#### 1.2.2. Operation append
 append() adds a new element in the end of a list
 ```
 values.append("last") # output would be [1, 3, "hello", 5.6, "last"]
 ```
-#### 1.1.3. Update an element of a list
+#### 1.2.3. Update an element of a list
 ```
 values[2] = 80  # output would be [1, 3, 80, 5.6]
 ```
-#### 1.1.4. Delete an element of a list
+#### 1.2.4. Delete an element of a list
 ```
 del values[0] #output would be [3, "hello", 5.6]
 ```
+#### 1.2.5. Reverse a list
+There is a method to reverse a list:
+```
+list = [1, 5, 80]
+print(reversed(list)) #output would be [80, 5, 1]
+```
 
-### 1.2. Tuples
+### 1.3. Tuples
 After creating a tuple it is immutable and same data type as list. Data in a tuple is written using parenthesis and commas.
 ```
 tuple = (3, "world", 5.6)
 print(tuple[1]) #output would be: "World"
 ```
-### 1.3. Dictionary
+### 1.4. Dictionary
 is an unordered sequence of data of key-value pair form. It is written with curly braces consist on key and value elements.
 ```
 dic = {1:"first name",2:"last name", "age":33}
 print(dic[age]) #output would be: 33
 ```
-#### 1.3.1. Create a dictionary
+#### 1.4.1. Create a dictionary
 ```
 dic = {}
 dic["a"] = 80
@@ -215,8 +221,39 @@ obj.getData()
 ```
 ## 6. Read and write files
 ### 6.1. Read file
-After opening file, don´t forget to close
+After opening file, don´t forget to close otherwise there can be memory leaks or the file can get corrupt
 ```
 file = open('example.txt')
+print(file.read())
+
+file.read(2) # will read first 2 characters
+
+file.readline() # will read the first row
+file.readline() # will read the second row
+
 file.close()
+```
+How to print line by line of a file:
+```
+file = open('example.txt')
+line = file.readline()
+while line!="":
+  print(line)
+  line = file.readline()
+
+file.close()
+```
+Difference between readline() method and readlines() method:
+The readlines method store each line in a list
+```
+for line in file.readlines():
+  print(line)  #output would be the same as done above with while
+```
+### 6.2. Write file
+Instead of opening and closing a file, there is one way were you can open a file without the need to use close() and that is by using keyword "with".
+You can also open a file in read (r) mode or in write (w) mode
+```
+with open('example.txt', 'r') as reader:
+  content = reader.readlines()
+  reversed(content)
 ```
