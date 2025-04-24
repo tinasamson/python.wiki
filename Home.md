@@ -319,3 +319,27 @@ except Exception as e:
 finally:
   print("Try except block finished")
 ```
+# 8. Reading and writing excel files
+Download openpyxl library:
+```
+pip install openpyxl
+```
+```
+import openpyxl
+book = openpyxl.load_workbook("home/file.xlxs")
+sheet = book.active
+cell = sheet.cell(row=1, column=2) # this will get the element in row 1 and column 2
+print(cell.value)  # to print the content of that cell
+sheet.cell(row=1, column=2).value = "Example"     #this is going to write "example" on row 2 and column2
+
+print(sheet.max_row)
+print(sheet.max_column)
+print(sheet["B1"].value)  #This will print the same as cell variable
+```
+How to iterate in all the values of your excel sheet:  
+```
+for i in range(1, sheet.max_row+1):
+
+  for j in range(1, sheet.max_column+1):
+    print(sheet.cell(row=i, column=j).value)
+```
