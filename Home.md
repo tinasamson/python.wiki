@@ -90,6 +90,12 @@ There is a method to reverse a list:
 list = [1, 5, 80]
 print(reversed(list)) #output would be [80, 5, 1]
 ```
+#### 1.2.6. Sort a list
+There is a method to sort a list:
+```
+list = ["b", "a", "g"]
+print(list.sort()) #output would be ["a", "b", "g"]
+```
 
 ### 1.3. Tuples
 After creating a tuple it is immutable and same data type as list. Data in a tuple is written using parenthesis and commas.
