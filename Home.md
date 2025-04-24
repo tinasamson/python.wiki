@@ -96,6 +96,12 @@ There is a method to sort a list:
 list = ["b", "a", "g"]
 print(list.sort()) #output would be ["a", "b", "g"]
 ```
+#### 1.2.7. Copy a list
+There is a method to copy a list:
+```
+list = ["b", "a", "g"]
+newList = list.copy()
+```
 
 ### 1.3. Tuples
 After creating a tuple it is immutable and same data type as list. Data in a tuple is written using parenthesis and commas.
