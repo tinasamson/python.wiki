@@ -335,6 +335,7 @@ sheet.cell(row=1, column=2).value = "Example"     #this is going to write "examp
 print(sheet.max_row)
 print(sheet.max_column)
 print(sheet["B1"].value)  #This will print the same as cell variable
+book.save("home/file.xlxs")  #To save after making changes
 ```
 How to iterate in all the values of your excel sheet:  
 ```
