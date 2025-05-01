@@ -7,7 +7,7 @@
 * Binary types: bytes, bytearray, memoryview
 * Mapping data type: dict
 * Boolean type: bool
-* Set data types: set, frozenset
+* Set data types: set, frozenset  
 
 ### 1.1. String
 String is a sequence of characters. Python supports Unicode characters. Generally, strings are represented by either single or double-quotes.
