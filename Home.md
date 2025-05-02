@@ -41,9 +41,12 @@ print(str1 in str)  #output would be True
 It is to split a string into two strings.
 ```
 str = "example.com"
-var = str.split(".") #Creates two strings: ["example", "com"]
+var = str.split(".")  # Creates two strings: ["example", "com"]
 
 print(var[0])  #output would be "example"
+
+string = "Hello World"
+print(string.split())   # Output would be: ["Hello", "World"]
 ```
 #### 1.1.4. Operation Strip
 It is to remove white space in de beginning and at the end of the string. lstrip() is to remove white space in the beginning and rstrip() is to remove white space at the end of the string.
@@ -101,6 +104,13 @@ There is a method to copy a list:
 ```
 list = ["b", "a", "g"]
 newList = list.copy()
+```
+#### 1.2.8. Operation pop()
+Removes an item of a list in a specific position
+```
+fruits = ['apple', 'banana', 'cherry']
+
+fruits.pop(1)
 ```
 
 ### 1.3. Tuples
