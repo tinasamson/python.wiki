@@ -59,6 +59,16 @@ print(str.lstrip()) #Output would be "Hello  "
 print(str.rstrip()) #Output would be "  Hello"
 ```
 
+#### 1.1.5. Operation upper() and lower()
+```
+txt = "Hello"
+
+print(txt.upper()) # Output is "HELLO"
+
+str = "WORLD"
+print(str.lower()) # Output is "world"
+```
+
 ### 1.2. List
 list is an ordered sequence of some data written using square brackets and commas.
 ```
